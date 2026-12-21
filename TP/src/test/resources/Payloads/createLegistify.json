@@ -1,0 +1,18 @@
+{
+    "id": 0,
+    "respondent": "",
+    "complainant": "",
+    "date of Filing": "",
+    "scrape_court": "",
+    "court_name": "",
+    "type_name": "",
+    "cino": "",
+    "court_data": {
+        "state": ""
+    },
+    "stage": "",
+    "case_status": "",
+    "case_no": "",
+    "city": "",
+    "date_of_registration": ""
+}
